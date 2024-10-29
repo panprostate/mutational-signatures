@@ -14,6 +14,8 @@ Test commit.
 
 `3_sample_assignments_to_clusters.R` and `permutation_test_cluster_assignments.py` code for assigning clusters to samples. This indicates the dominant mutational process in each sample. These assignments are then used for linking mutational processes to clinical outcomes.
 
+`4_association_clinical_outcomes.R` code for analyses correlating mutational processes with clinical outcomes (metastasis-free survival, gleason grades, metastasis indicator and age)
+
 
 
 
