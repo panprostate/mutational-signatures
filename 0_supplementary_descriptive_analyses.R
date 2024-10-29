@@ -176,23 +176,20 @@ PURITIES=read.table(file=paste0(BASE,"/data/Metadata/Cellularity_Ploidy_Estimate
 colnames(PURITIES)[1]="WGS_AssayID"
 
 dfPurities=left_join(PPCG.TABLE[,c(3,23,192,193)],PURITIES,by="WGS_AssayID")
-dfPurities$cluster=ifelse(!is.na(dfPurities$cluster_id),dfPurities$cluster_id,
-                          ifelse(!is.na(dfPurities$nonCIN.cluster_id),dfPurities$nonCIN.cluster_id,
-                                 ifelse(dfPurities$NoCIN_prop==0,"NoCluster.CIN","NoCluster.NoCIN")))
+dfPurities$groups=ifelse(!is.na(dfPurities$cluster_id),"Cluster-CIN",
+                         ifelse(!is.na(dfPurities$nonCIN.cluster_id),"Cluster-NoCIN",
+                                ifelse(dfPurities$NoCIN_prop==0,"NoCluster-CIN","NoCluster-NoCIN")))
 
 dfPurities=reshape2::melt(dfPurities[,c(1,5,7)])
-dfPurities$cluster=factor(dfPurities$cluster,levels=c("Cluster-1","Cluster-2","Cluster-3",
-                                                      "Cluster-4","Cluster-5",
-                                                      "Cluster-6","Cluster-7","Cluster-8",
-                                                      "nonCIN.Cluster-1","nonCIN.Cluster-2",
-                                                      "nonCIN.Cluster-3","nonCIN.Cluster-4",
-                                                      "NoCluster.CIN","NoCluster.NoCIN"))
-p = ggplot(dfPurities,aes(x=cluster,y=value))+
+dfPurities$groups=factor(dfPurities$groups,levels=c("Cluster-CIN","Cluster-NoCIN",
+                                                    "NoCluster-CIN","NoCluster-NoCIN"))
+
+
+p = ggplot(dfPurities,aes(x=groups,y=value))+
     geom_boxplot(outlier.shape = NA, color="grey30")+
-    geom_point(aes(fill=cluster), pch = 21, col = "black", position = position_jitter(0.1), alpha = 0.8) +
-    # ggpubr::stat_compare_means(size=2)+
+    geom_point(pch = 21, col = "black", position = position_jitter(0.2), alpha = 0.8) +
     labs(x = "", y = "Sample purity") +
-    theme(axis.text.x = element_text(angle=90, hjust = 1, vjust = 0.5, size = 5),
+    theme(axis.text.x = element_text(size = 5),
           axis.text.y = element_text(size = 5),
           legend.position = "none")
-ggsave(paste0(PLOTS_DIR, "/SuppFig31_Purities_Clusters.png"), p, width = 120, height = 80, units = "mm")
+ggsave(paste0(PLOTS_DIR, "/SuppFig31_Purities_Clusters.svg"), p, width = 100, height = 60, units = "mm")
