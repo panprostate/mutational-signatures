@@ -187,6 +187,7 @@ dfPurities$groups=factor(dfPurities$groups,levels=c("Cluster-CIN","Cluster-NoCIN
 
 p = ggplot(dfPurities,aes(x=groups,y=value))+
     geom_boxplot(outlier.shape = NA, color="grey30")+
+    geom_hline(yintercept = 0.20, color= "red", size = 0.6, linetype="dashed") +
     geom_point(pch = 21, col = "black", position = position_jitter(0.2), alpha = 0.8) +
     labs(x = "", y = "Sample purity") +
     theme(axis.text.x = element_text(size = 5),

@@ -87,12 +87,12 @@ Heatmap(DEFS, column_title = "Mutational processes definitions", cluster_rows = 
 dev.off()
 
 
-#### 2. ASSIGN MUTATIONAL PROCESSES ############################################
+#### 2. ASSIGN DOMINANT MUTATIONAL PROCESSES ###################################
 
 EXPS = as.matrix(PPCG.TABLE[,c(97:116,137:146,45:50,24:31)])
 row.names(EXPS) = PPCG.TABLE$WGS_AssayID
 
-## Manhattan distances
+## Cosine distances
 dists<-do.call(rbind,lapply(1:nrow(EXPS), function(thisSamp){
     lsa::cosine(EXPS[thisSamp,],t(dfDEFS))
 }))
@@ -136,4 +136,128 @@ round((prop.table(table(ASSIGN$New_assignment))*100),1)
 colnames(ASSIGN)[1]="WGS_AssayID"
 saveRDS(ASSIGN,paste0(OUTPUT_DIR,"/MutProcesses_Assignment_Patients_PPCG.rds"))
 
+
+#### 3. FREQUENCY SAMPLES WITH ACTIVE MUTATIONAL PROCESSES #####################
+
+## Cosine similarities distributions
+df=melt(dists)
+df$Var2=factor(df$Var2,levels = paste0("Cluster-",1:8))
+ggplot(df, aes(x = value, color = Var2)) + 
+    geom_vline(xintercept = 0.8, color= "red", size = 0.6, linetype="dashed") +
+    # geom_vline(xintercept = 0.85, color= "blue", size = 0.6, linetype="dashed") +
+    geom_density(alpha = 0.8, adjust = 2) +
+    xlab("Cosine similarities") + ylab("Density") + 
+    labs(colour = "Clusters") +
+    theme(text = element_text(size = 7),
+          axis.text = element_text(size = 6),
+          axis.line = element_line(size = 0.5), 
+          axis.ticks = element_line(size = 0.5),
+          axis.ticks.length = unit(.1, "cm"))
+
+## Which processes are significantly contributing to genomic scars?
+thresh=0.8
+ACTIVE<-as.data.frame(do.call(cbind,lapply(1:ncol(dists),function(thisClust){
+    id=colnames(dists)[thisClust]
+    vals=dists[,thisClust]
+    idx=which(vals>thresh)
+    dom=ASSIGN$WGS_AssayID[ASSIGN$New_assignment==id]
+    act=unique(c(names(vals[idx]),dom))
+    
+    vals=ifelse(names(vals)%in%act,TRUE,FALSE)
+    return(vals)
+})))
+colnames(ACTIVE)=colnames(dists)
+row.names(ACTIVE)=row.names(dists)
+
+# Table 1
+FREQS<-as.data.frame(do.call(rbind,lapply(1:ncol(ACTIVE),function(thisClust){
+    act=ACTIVE[,thisClust]
+    out=c(colnames(ACTIVE)[thisClust],length(act[act==TRUE]),length(act[act==TRUE])/nrow(ACTIVE))
+    return(out)
+})))
+colnames(FREQS)=c("mutprocess","n","freq")
+FREQS[,c(2:3)]=sapply(2:3,function(x)as.numeric(FREQS[,x]))
+FREQS$freq=FREQS$freq*100
+FREQS$mutprocess=factor(FREQS$mutprocess,levels = paste0("Cluster-",1:8))
+
+# How many samples are HRD? Do they match to gene-based approach? => sanity test of the process
+table(ACTIVE$`Cluster-7`,ACTIVE$`Cluster-8`)
+hrd=PPCG.TABLE[,c(3,93)]
+act=cbind(row.names(ACTIVE),ACTIVE)
+colnames(act)[1]="WGS_AssayID"
+hrd=left_join(act,hrd,by="WGS_AssayID")
+hrd$mutproc=ifelse(hrd$`Cluster-7`==T | hrd$`Cluster-8`==T,TRUE,FALSE)
+table(hrd$HRD,hrd$mutproc)
+
+
+# Explaining "mixed" samples
+ids=ASSIGN$WGS_AssayID[ASSIGN$New_assignment=="Mixed"]
+mixed=ACTIVE[row.names(ACTIVE)%in%ids,]
+mixed.frqs<-as.data.frame(do.call(rbind,lapply(1:ncol(mixed),function(thisClust){
+    act=mixed[,thisClust]
+    out=c(colnames(mixed)[thisClust],length(act[act==TRUE]),length(act[act==TRUE])/nrow(mixed))
+    return(out)
+})))
+colnames(mixed.frqs)=c("mutprocess","n","freq")
+mixed.frqs[,c(2:3)]=sapply(2:3,function(x)as.numeric(mixed.frqs[,x]))
+mixed.frqs$freq=mixed.frqs$freq*100
+mixed.frqs$mutprocess=factor(mixed.frqs$mutprocess,levels = paste0("Cluster-",1:8))
+
+nmuts<-as.data.frame(do.call(rbind,lapply(1:nrow(mixed),function(thisSamp){
+    act=mixed[thisSamp,]
+    out=c(row.names(mixed)[thisSamp],length(act[act==TRUE]))
+    return(out)
+})))
+colnames(nmuts)=c("sample","nactive")
+nmuts$nactive=as.numeric(nmuts$nactive)
+nmuts.freqs=nmuts%>%group_by(nactive)%>%summarise(n=n())
+nmuts.freqs$freq=nmuts.freqs$n/nrow(mixed)
+
+png(file=paste0(OUTPUT_DIR, "/SuppFig32_BarPlot_MutProcesses_Mixed.png"), width = 100, height = 100, units = "mm", res = 300)
+p1=ggplot(FREQS, aes(x = mutprocess, y = freq)) + 
+    geom_bar(stat = "identity") +
+    xlab("Mutational process") + ylab("Frequency of samples (%)") + 
+    labs(title="",
+         subtitle = "Number of samples with genomic scars linked to each mutational processes")+
+    theme(text = element_text(size = 7),
+          axis.text = element_text(size = 6),
+          axis.line = element_line(size = 0.5), 
+          axis.ticks = element_line(size = 0.5),
+          axis.ticks.length = unit(.1, "cm"))
+
+p2=ggplot(nmuts.freqs, aes(x = as.character(nactive), y = freq)) + 
+    geom_bar(stat = "identity") +
+    xlab("Number of mutational process") + ylab("Frequency of samples (%)") + 
+    labs(title="",
+         subtitle = "Number of mutational processes shaping each sample")+
+    theme(text = element_text(size = 7),
+          axis.text = element_text(size = 6),
+          axis.line = element_line(size = 0.5), 
+          axis.ticks = element_line(size = 0.5),
+          axis.ticks.length = unit(.1, "cm"))
+print(ggarrange(p1,p2,hjust = T, ncol = 1))
+dev.off()
+
+# What's going on with mixed samples without any significant process?
+# They look mainly linked to clock-like signatures or have a really altered genome
+ids=nmuts$sample[nmuts$nactive==0]
+cos=dists[row.names(dists)%in%ids,]
+
+Heatmap(cos, column_title = "cosines in mixed", cluster_rows = TRUE, cluster_columns = FALSE,
+        show_row_names = FALSE)
+
+Heatmap(EXPS[row.names(EXPS)%in%ids,], column_title = "exposures in mixed", cluster_rows = TRUE, cluster_columns = FALSE,
+        show_row_names = FALSE)
+
+cos=melt(cos)
+ggplot(cos, aes(x = value, color = Var2)) + 
+    # geom_vline(xintercept = 0.8, color= "red", size = 0.6, linetype="dashed") +
+    geom_density(alpha = 0.8, adjust = 2) +
+    xlab("Cosine similarities") + ylab("Density") + 
+    labs(colour = "Clusters") +
+    theme(text = element_text(size = 7),
+          axis.text = element_text(size = 6),
+          axis.line = element_line(size = 0.5), 
+          axis.ticks = element_line(size = 0.5),
+          axis.ticks.length = unit(.1, "cm"))
 
