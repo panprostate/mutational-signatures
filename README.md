@@ -2,8 +2,6 @@
 
 This repository contains software and analysis code used for the publication XXX
 
-Test commit.
-
 ## Content
 
 `0_supplementary_descriptive_analyses.R` code for REMARK diagram (Fig S1), purities distribution (Fig S31), and exposures of CX signatures in the cohort (Fig S2)
