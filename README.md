@@ -1,7 +1,10 @@
-# PPCG mutational processes
+# Integrated signatures define mutational processes in prostate cancer
+## PPCG Mutational Processes working group
 
 This repository contains software and analysis code used for the publication   
-*"Integrated signatures define mutational processes in prostate cancer"* by Gruber AJ, Vidas Olsen A, Hernando B, Cheng KCL et al.
+*"Integrated signatures define mutational processes in prostate cancer"* by Andreas J Gruber#, André V Olsen#, Barbara Hernando#, Kevin CL Cheng# et al. Geoff Macintyre\*, Jüri Reimand\*, Joachim Weischenfeldt\*
+
+
 
 The scripts used for the analyses presented in the publication are described below. The data required to reproduce the figures are provided in the `input_data` folder. Access to the raw data needed to rerun the full analyses must be requested separately, although all analysis code is publicly available. 
 
