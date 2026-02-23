@@ -1,0 +1,12 @@
+"Motif_effect","Factor_overlap","SNV_count"
+"AR motif gain",FALSE,273
+"AR motif gain",TRUE,8
+"AR motif loss",FALSE,332
+"AR motif loss",TRUE,33
+"FOXA1 motif gain",FALSE,726
+"FOXA1 motif gain",TRUE,12
+"FOXA1 motif loss",FALSE,837
+"FOXA1 motif loss",TRUE,44
+"HOXB13 motif gain",FALSE,30
+"HOXB13 motif loss",FALSE,93
+"HOXB13 motif loss",TRUE,6

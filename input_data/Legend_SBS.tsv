@@ -1,0 +1,107 @@
+UID_SBS	sig_numbers	sig_colors	sig_legends	color	level
+UID_SBS_1a	1a	chartreuse3	SBS1: Deamination (clock-like)	chartreuse3	SBS1
+UID_SBS_2a	2a	firebrick3	SBS2: APOBEC	firebrick3	SBS2
+UID_SBS_3a	3a	dodgerblue3	SBS3: Defective HR repair	dodgerblue3	SBS3
+UID_SBS_4a	4a	darkgoldenrod4	SBS4: smoking associated	darkgoldenrod4	SBS4
+UID_SBS_5a	5a	chartreuse4	SBS5: Unknown (clock-like)	chartreuse4	SBS5
+UID_SBS_6a	6a	hotpink4	SBS6: MMR deficient	hotpink4	SBS6
+UID_SBS_7a	7a	darkolivegreen1	SBS7a: UV light	darkolivegreen1	SBS7a
+UID_SBS_7b	7b	darkolivegreen1	SBS7b: UV light	darkolivegreen1	SBS7b
+UID_SBS_7c	7c	darkolivegreen1	SBS7c: UV light	darkolivegreen1	SBS7c
+UID_SBS_7d	7d	darkolivegreen1	SBS7d: UV light	darkolivegreen1	SBS7d
+UID_SBS_8a	8a	lightsalmon2	SBS8: Unknown	lightsalmon2	SBS8
+UID_SBS_9a	9a	skyblue2	SBS9: Polymerase n	skyblue2	SBS9
+UID_SBS_10a	10a	blue	SBS10a: POLE	blue	SBS10a
+UID_SBS_10b	10b	darkblue	SBS10b: POLE	darkblue	SBS10b
+UID_SBS_10c	10c	#1f78b4	SBS10c: POLD1	#1f78b4	SBS10c
+UID_SBS_10d	10d	#a6cee3	SBS10d: POLD1	#a6cee3	SBS10d
+UID_SBS_11a	11a	burlywood1	SBS11: Temozolomide treatment	burlywood1	SBS11
+UID_SBS_12a	12a	darkslategray1	SBS12: Unknown	darkslategray1	SBS12
+UID_SBS_13a	13a	red	SBS13: APOBEC	red	SBS13
+UID_SBS_14a	14a	yellow3	SBS14: POLE + MMR deficient	yellow3	SBS14
+UID_SBS_15a	15a	pink	SBS15: MMR deficient	pink	SBS15
+UID_SBS_16a	16a	darkseagreen2	SBS16: Unknown	darkseagreen2	SBS16
+UID_SBS_17a	17a	aquamarine2	SBS17a: Unknown	aquamarine2	SBS17a
+UID_SBS_17b	17b	aquamarine4	SBS17b: Unknown	aquamarine4	SBS17b
+UID_SBS_18a	18a	orange3	SBS18: ROS	orange3	SBS18
+UID_SBS_19a	19a	lightskyblue1	SBS19: Unknown	lightskyblue1	SBS19
+UID_SBS_20a	20a	chartreuse	SBS20: POLD1 + MMR deficient	chartreuse	SBS20
+UID_SBS_21a	21a	cyan	SBS21: MMR deficient	cyan	SBS21
+UID_SBS_22a	22a	lightsteelblue1	SBS22a: Aristolochic acid	lightsteelblue1	SBS22a
+UID_SBS_22b	22b	lightsteelblue1	SBS22b: Aristolochic acid	lightsteelblue1	SBS22b
+UID_SBS_23a	23a	navajowhite2	SBS23: Unknown	navajowhite2	SBS23
+UID_SBS_24a	24a	palegreen2	SBS24: Aflatoxin	palegreen2	SBS24
+UID_SBS_25a	25a	paleturquoise2	SBS25: Chemotherapy	paleturquoise2	SBS25
+UID_SBS_26a	26a	lightseagreen	SBS26: MMR deficient	lightseagreen	SBS26
+UID_SBS_27a	27a	gray20	SBS27: Possible artefact	gray20	SBS27
+UID_SBS_28a	28a	slategray2	SBS28: Unknown	slategray2	SBS28
+UID_SBS_29a	29a	lightgoldenrod2	SBS29: Tabacco chewing	lightgoldenrod2	SBS29
+UID_SBS_30a	30a	darkolivegreen1	SBS30: MMR deficient	darkolivegreen1	SBS30
+UID_SBS_31a	31a	aquamarine4	SBS31: Platium chemotherapy	aquamarine4	SBS31
+UID_SBS_32a	32a	chocolate	SBS32: Azathioprine treatment	chocolate	SBS32
+UID_SBS_33a	33a	coral3	SBS33: Unknown	coral3	SBS33
+UID_SBS_34a	34a	bisque1	SBS34: Unknown	bisque1	SBS34
+UID_SBS_35a	35a	azure3	SBS35: Platinum chemotherapy	azure3	SBS35
+UID_SBS_36a	36a	cornflowerblue	SBS36: MMR deficient	cornflowerblue	SBS36
+UID_SBS_37a	37a	darkorange2	SBS37: Unknown	darkorange2	SBS37
+UID_SBS_38a	38a	darkgray	SBS38: UV light (indirect)	darkgray	SBS38
+UID_SBS_39a	39a	darkolivegreen4	SBS39: Unknown	darkolivegreen4	SBS39
+UID_SBS_40a	40a	darkseagreen2	SBS40a: Unknown	darkseagreen2	SBS40a
+UID_SBS_40b	40b	darkseagreen4	SBS40b: Unknown	darkseagreen4	SBS40b
+UID_SBS_41a	41a	gray60	SBS41: Unknown	gray60	SBS41
+UID_SBS_42a	42a	greenyellow	SBS42: Haloalkanes	greenyellow	SBS42
+UID_SBS_43a	43a	gray20	SBS43: Possible artefact	gray20	SBS43
+UID_SBS_44a	44a	deeppink1	SBS44: MMR deficient	deeppink1	SBS44
+UID_SBS_45a	45a	gray20	SBS45: Possible artefact	gray20	SBS45
+UID_SBS_46a	46a	gray20	SBS46: Possible artefact	gray20	SBS46
+UID_SBS_47a	47a	gray20	SBS47: Possible artefact	gray20	SBS47
+UID_SBS_48a	48a	gray20	SBS48: Possible artefact	gray20	SBS48
+UID_SBS_49a	49a	gray20	SBS49: Possible artefact	gray20	SBS49
+UID_SBS_50a	50a	gray20	SBS50: Possible artefact	gray20	SBS50
+UID_SBS_51a	51a	gray20	SBS51: Possible artefact	gray20	SBS51
+UID_SBS_52a	52a	gray20	SBS52: Possible artefact	gray20	SBS52
+UID_SBS_53a	53a	gray20	SBS53: Possible artefact	gray20	SBS53
+UID_SBS_54a	54a	gray20	SBS54: Possible artefact	gray20	SBS54
+UID_SBS_55a	55a	gray20	SBS55: Possible artefact	gray20	SBS55
+UID_SBS_56a	56a	yellow1	SBS56: Possible artefact	yellow1	SBS56
+UID_SBS_57a	57a	gray20	SBS57: Possible artefact	gray20	SBS57
+UID_SBS_58a	58a	gray20	SBS58: Possible artefact	gray20	SBS58
+UID_SBS_59a	59a	gray20	SBS59: Possible artefact	gray20	SBS59
+UID_SBS_60a	60a	gray20	SBS60: Possible artefact	gray20	SBS60
+UID_SBS_84a	84a	orangered	SBS84: Cytidine deaminase (AID)	orangered	SBS84
+UID_SBS_85a	85a	gray80	SBS85: Cytidine deaminase (AID)	gray80	SBS85
+UID_SBS_86a	86a	gray80	SBS86: Unknown chemotherapy	gray80	SBS86
+UID_SBS_87a	87a	gray80	SBS87: Thiopurine chemotherapy	gray80	SBS87
+UID_SBS_88a	88a	mediumvioletred	SBS88: Colibactin exposure (PKS)	mediumvioletred	SBS88
+UID_SBS_89a	89a	gray80	SBS89: Unknown	gray80	SBS89
+UID_SBS_90a	90a	gray80	SBS90: Duocarmycin exposure	gray80	SBS90
+UID_SBS_91a	91a	gray80	SBS91: Unknown	gray80	SBS91
+UID_SBS_92a	92a	gray80	SBS92: Tabacco smoking	gray80	SBS92
+UID_SBS_93a	93a	steelblue3	SBS93: Unknown	steelblue3	SBS93
+UID_SBS_94a	94a	gray80	SBS94: Unknown	gray80	SBS94
+UID_SBS_A	A	forestgreen	SBSA: Novel signature	forestgreen	SBSA
+UID_SBS_B	B	darkslategray1	SBSB: Novel signature	darkslategray1	SBSB
+UID_SBS_C	C	pink	SBSC: Novel signature	pink	SBSC
+UID_SBS_D	D	#9e9ac8	SBSD: Novel signature	#9e9ac8	SBSD
+UID_SBS_E	E	aquamarine2	SBSE: Novel signature	aquamarine2	SBSE
+UID_SBS_F	F	aquamarine2	SBSF: Novel signature	aquamarine2	SBSF
+UID_SBS_G	G	aquamarine2	SBSG: Novel signature	aquamarine2	SBSG
+UID_SBS_H	H	aquamarine2	SBSH: Novel signature	aquamarine2	SBSH
+UID_SBS_I	I	aquamarine2	SBSI: Novel signature	aquamarine2	SBSI
+UID_SBS_J	J	aquamarine2	SBSJ: Novel signature	aquamarine2	SBSJ
+UID_SBS_K	K	aquamarine2	SBSK: Novel signature	aquamarine2	SBSK
+UID_SBS_L	L	aquamarine2	SBSL: Novel signature	aquamarine2	SBSL
+UID_SBS_M	M	aquamarine2	SBSM: Novel signature	aquamarine2	SBSM
+UID_SBS_N	N	aquamarine2	SBSN: Novel signature	aquamarine2	SBSN
+UID_SBS_O	O	aquamarine2	SBSO: Novel signature	aquamarine2	SBSO
+UID_SBS_P	P	aquamarine2	SBSP: Novel signature	aquamarine2	SBSP
+UID_SBS_Q	Q	aquamarine2	SBSQ: Novel signature	aquamarine2	SBSQ
+UID_SBS_R	R	aquamarine2	SBSR: Novel signature	aquamarine2	SBSR
+UID_SBS_S	S	aquamarine2	SBSS: Novel signature	aquamarine2	SBSS
+UID_SBS_T	T	aquamarine2	SBST: Novel signature	aquamarine2	SBST
+UID_SBS_U	U	aquamarine2	SBSU: Novel signature	aquamarine2	SBSU
+UID_SBS_V	V	aquamarine2	SBSV: Novel signature	aquamarine2	SBSV
+UID_SBS_W	W	aquamarine2	SBSW: Novel signature	aquamarine2	SBSW
+UID_SBS_X	X	aquamarine2	SBSX: Novel signature	aquamarine2	SBSX
+UID_SBS_Y	Y	aquamarine2	SBSY: Novel signature	aquamarine2	SBSY
+UID_SBS_Z	Z	aquamarine2	SBSZ: Novel signature	aquamarine2	SBSZ

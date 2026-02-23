@@ -1,0 +1,27 @@
+UID_ID	sig_numbers	sig_colors	sig_legends	color	level
+UID_ID_1a	1a	chartreuse3	ID1: DNA replication slippage	chartreuse3	ID1
+UID_ID_2a	2a	darkgoldenrod4	ID2: DNA replication slippage	darkgoldenrod4	ID2
+UID_ID_3a	3a	darkorange2	ID3: Tobacco smoking	darkorange2	ID3
+UID_ID_4a	4a	darkolivegreen1	ID4: Unknown	darkolivegreen1	ID4
+UID_ID_5a	5a	red	ID5: Unknown	red	ID5
+UID_ID_6a	6a	blue	ID6: Defective HR repair	blue	ID6
+UID_ID_7a	7a	hotpink4	ID7: MMR deficient	hotpink4	ID7
+UID_ID_8a	8a	#1f78b4	ID8: Defective HR repair	#1f78b4	ID8
+UID_ID_9a	9a	skyblue2	ID9: Unknown	skyblue2	ID9
+UID_ID_10a	10a	red	ID10: Unknown	red	ID10
+UID_ID_11a	11a	burlywood1	ID11: Unknown	burlywood1	ID11
+UID_ID_12a	12a	lightsteelblue1	ID12: Unknown	lightsteelblue1	ID12
+UID_ID_13a	13a	navajowhite2	ID13: Tobacco smoking	navajowhite2	ID13
+UID_ID_14a	14a	steelblue3	ID14: Unknown	steelblue3	ID14
+UID_ID_15a	15a	paleturquoise2	ID15: Unknown	paleturquoise2	ID15
+UID_ID_16a	16a	salmon4	ID16: Unknown	salmon4	ID16
+UID_ID_17a	17a	orange3	ID17: Mutations TOP2A	orange3	ID17
+UID_ID_18a	18a	mediumvioletred	ID18: Colibactin exposure (PKS)	mediumvioletred	ID18
+UID_ID_A	A	forestgreen	IDA: Novel signature	forestgreen	IDA
+UID_ID_B	B	darkslategray1	IDB: Novel signature	darkslategray1	IDB
+UID_ID_C	C	pink	IDC: Novel signature	pink	IDC
+UID_ID_D	D	darkseagreen2	IDD: Novel signature	darkseagreen2	IDD
+UID_ID_E	E	aquamarine2	IDE: Novel signature	aquamarine2	IDE
+UID_ID_F	F	aquamarine4	IDF: Novel signature	aquamarine4	IDF
+UID_ID_G	G	peachpuff2	IDG: Novel signature	peachpuff2	IDG
+UID_ID_H	H	lightskyblue1	IDH: Novel signature	lightskyblue1	IDH

@@ -1,0 +1,33 @@
+UID_CN	sig_numbers	sig_colors	sig_legends	color	level
+UID_CN_1a	1a	chartreuse3	CN1: Diploid (WGDx0)	chartreuse3	CN1
+UID_CN_2a	2a	darkgoldenrod4	CN2: Tetraploid (WGDx1)	darkgoldenrod4	CN2
+UID_CN_3a	3a	darkorange2	CN3: Octoploid (WGDx2)	darkorange2	CN3
+UID_CN_4a	4a	darkolivegreen1	CN4: Chromothripsis	darkolivegreen1	CN4
+UID_CN_5a	5a	paleturquoise2	CN5: Chromothripsis	paleturquoise2	CN5
+UID_CN_6a	6a	blue	CN6: Chromothripsis before WGD	blue	CN6
+UID_CN_7a	7a	hotpink4	CN7: Chromothripsis associated amplification	hotpink4	CN7
+UID_CN_8a	8a	#1f78b4	CN8: Chromothripsis associated amplification	#1f78b4	CN8
+UID_CN_9a	9a	red	CN9: Focal LOH	red	CN9
+UID_CN_10a	10a	red	CN10: Focal LOH, WGDx1	red	CN10
+UID_CN_11a	11a	burlywood1	CN11: Focal LOH, WGDx2	burlywood1	CN11
+UID_CN_12a	12a	lightsteelblue1	CN12: Focal LOH, WGDx1	lightsteelblue1	CN12
+UID_CN_13a	13a	navajowhite2	CN13: Chromosomal LOH	navajowhite2	CN13
+UID_CN_14a	14a	steelblue3	CN14: Chromosomal LOH, WGDx1	steelblue3	CN14
+UID_CN_15a	15a	dodgerblue3	CN15: Chromosomal LOH, WGDx2	dodgerblue3	CN15
+UID_CN_16a	16a	salmon4	CN16: Chromosomal LOH, WGDx1.	salmon4	CN16
+UID_CN_17a	17a	orange3	CN17: Tandem duplication & HRD.	orange3	CN17
+UID_CN_18a	18a	mediumvioletred	CN18: Unknown.	mediumvioletred	CN18
+UID_CN_19a	19a	lightskyblue1	CN19: Unknown.	lightskyblue1	CN19
+UID_CN_20a	20a	lightskyblue1	CN20: Unknown.	lightskyblue1	CN20
+UID_CN_21a	21a	lightskyblue1	CN21: Unknown.	lightskyblue1	CN21
+UID_CN_22a	22a	lightskyblue1	CN22: Possible Artefact.	lightskyblue1	CN22
+UID_CN_23a	23a	lightskyblue1	CN23: Possible Artefact.	lightskyblue1	CN23
+UID_CN_24a	24a	lightskyblue1	CN24: Possible Artefact.	lightskyblue1	CN24
+UID_CN_A	A	forestgreen	CNA: Novel signature	forestgreen	CNA
+UID_CN_B	B	darkslategray1	CNB: Novel signature	darkslategray1	CNB
+UID_CN_C	C	pink	CNC: Novel signature	pink	CNC
+UID_CN_D	D	darkseagreen2	CND: Novel signature	darkseagreen2	CND
+UID_CN_E	E	aquamarine2	CNE: Novel signature	aquamarine2	CNE
+UID_CN_F	F	aquamarine4	CNF: Novel signature	aquamarine4	CNF
+UID_CN_G	G	peachpuff2	CNG: Novel signature	peachpuff2	CNG
+UID_CN_H	H	lightskyblue1	CNH: Novel signature	lightskyblue1	CNH

@@ -1,0 +1,29 @@
+UID_SV	sig_numbers	sig_colors	sig_legends	color	level
+UID_SV_1a	1a	#e41a1c	SV1: Long Tandem Dublications	#e41a1c	SV1
+UID_SV_2a	2a	#377eb8	SV2: Translocations	#377eb8	SV2
+UID_SV_3a	3a	#4daf4a	SV3: Short Tandem Dublications	#4daf4a	SV3
+UID_SV_4a	4a	#984ea3	SV4: Clusterd Translocations	#984ea3	SV4
+UID_SV_5a	5a	#ff7f00	SV5: Short Deletions	#ff7f00	SV5
+UID_SV_6a	6a	#ffff33	SV6a: Clusterd rearrangments	#ffff33	SV6
+UID_SV_6b	6b	#ffff33	SV6b: Clusterd rearrangments	#ffff33	SV6b
+UID_SV_7a	7a	#a65628	SV7: Long Deletions	#a65628	SV7
+UID_SV_8a	8a	#f781bf	SV8: Short Invs	#f781bf	SV8
+UID_SV_9a	9a	#999999	SV9: Extremly Short Deletions	#999999	SV9
+UID_SV_10a	10a	red	SV10: Shorter length rearrangments	red	SV10
+UID_SV_11a	11a	burlywood1	SV11: Longer rearrangments	burlywood1	SV11
+UID_SV_12a	12a	lightsteelblue1	SV12: Clusterd rearrangments	lightsteelblue1	SV12
+UID_SV_13a	13a	navajowhite2	SV13: Dominated by Inverstions	navajowhite2	SV13
+UID_SV_14a	14a	steelblue3	SV14: Very Long Tandem Dublications	steelblue3	SV14
+UID_SV_15a	15a	dodgerblue3	SV15: Identified in Single tumour / artefact?	dodgerblue3	SV15
+UID_SV_16a	16a	salmon4	SV16: Identified in Single tumour / artefact?	salmon4	SV16
+UID_SV_17a	17a	orange3	SV17: Identified in Single tumour / artefact?	orange3	SV17
+UID_SV_18a	18a	mediumvioletred	SV18: Identified in Single tumour / artefact?	mediumvioletred	SV18
+UID_SV_19a	19a	lightskyblue1	SV19: Identified in Single tumour / artefact?	lightskyblue1	SV19
+UID_SV_A	A	forestgreen	SVA: Novel signature	forestgreen	SVA
+UID_SV_B	B	darkslategray1	SVB: Novel signature	darkslategray1	SVB
+UID_SV_C	C	pink	SVC: Novel signature	pink	SVC
+UID_SV_D	D	darkseagreen2	SVD: Novel signature	darkseagreen2	SVD
+UID_SV_E	E	aquamarine2	SVE: Novel signature	aquamarine2	SVE
+UID_SV_F	F	aquamarine4	SVF: Novel signature	aquamarine4	SVF
+UID_SV_G	G	peachpuff2	SVG: Novel signature	peachpuff2	SVG
+UID_SV_H	H	lightskyblue1	SVH: Novel signature	lightskyblue1	SVH

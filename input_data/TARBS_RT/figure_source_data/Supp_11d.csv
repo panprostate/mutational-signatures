@@ -1,0 +1,405 @@
+"Iteration","Group","Motif_effect","SNV_count"
+"iter1","Randomized","Fused AR motif",13
+"iter1","Randomized","Fused FOXA1 motif",26
+"iter1","Randomized","Fused HOXB13 motif",24
+"iter10","Randomized","Fused AR motif",11
+"iter10","Randomized","Fused FOXA1 motif",31
+"iter10","Randomized","Fused HOXB13 motif",20
+"iter100","Randomized","Fused AR motif",17
+"iter100","Randomized","Fused FOXA1 motif",42
+"iter100","Randomized","Fused HOXB13 motif",22
+"iter11","Randomized","Fused AR motif",12
+"iter11","Randomized","Fused FOXA1 motif",34
+"iter11","Randomized","Fused HOXB13 motif",20
+"iter12","Randomized","Fused AR motif",11
+"iter12","Randomized","Fused FOXA1 motif",34
+"iter12","Randomized","Fused HOXB13 motif",18
+"iter13","Randomized","Fused AR motif",13
+"iter13","Randomized","Fused FOXA1 motif",31
+"iter13","Randomized","Fused HOXB13 motif",33
+"iter14","Randomized","Fused AR motif",10
+"iter14","Randomized","Fused FOXA1 motif",31
+"iter14","Randomized","Fused HOXB13 motif",26
+"iter15","Randomized","Fused AR motif",10
+"iter15","Randomized","Fused FOXA1 motif",28
+"iter15","Randomized","Fused HOXB13 motif",24
+"iter16","Randomized","Fused AR motif",14
+"iter16","Randomized","Fused FOXA1 motif",33
+"iter16","Randomized","Fused HOXB13 motif",26
+"iter17","Randomized","Fused AR motif",15
+"iter17","Randomized","Fused FOXA1 motif",33
+"iter17","Randomized","Fused HOXB13 motif",14
+"iter18","Randomized","Fused AR motif",12
+"iter18","Randomized","Fused FOXA1 motif",31
+"iter18","Randomized","Fused HOXB13 motif",26
+"iter19","Randomized","Fused AR motif",21
+"iter19","Randomized","Fused FOXA1 motif",33
+"iter19","Randomized","Fused HOXB13 motif",21
+"iter2","Randomized","Fused AR motif",12
+"iter2","Randomized","Fused FOXA1 motif",34
+"iter2","Randomized","Fused HOXB13 motif",12
+"iter20","Randomized","Fused AR motif",19
+"iter20","Randomized","Fused FOXA1 motif",35
+"iter20","Randomized","Fused HOXB13 motif",29
+"iter21","Randomized","Fused AR motif",13
+"iter21","Randomized","Fused FOXA1 motif",33
+"iter21","Randomized","Fused HOXB13 motif",24
+"iter22","Randomized","Fused AR motif",13
+"iter22","Randomized","Fused FOXA1 motif",27
+"iter22","Randomized","Fused HOXB13 motif",20
+"iter23","Randomized","Fused AR motif",11
+"iter23","Randomized","Fused FOXA1 motif",51
+"iter23","Randomized","Fused HOXB13 motif",12
+"iter24","Randomized","Fused AR motif",15
+"iter24","Randomized","Fused FOXA1 motif",41
+"iter24","Randomized","Fused HOXB13 motif",20
+"iter25","Randomized","Fused AR motif",11
+"iter25","Randomized","Fused FOXA1 motif",30
+"iter25","Randomized","Fused HOXB13 motif",19
+"iter26","Randomized","Fused AR motif",15
+"iter26","Randomized","Fused FOXA1 motif",26
+"iter26","Randomized","Fused HOXB13 motif",23
+"iter27","Randomized","Fused AR motif",19
+"iter27","Randomized","Fused FOXA1 motif",46
+"iter27","Randomized","Fused HOXB13 motif",18
+"iter28","Randomized","Fused AR motif",16
+"iter28","Randomized","Fused FOXA1 motif",38
+"iter28","Randomized","Fused HOXB13 motif",24
+"iter29","Randomized","Fused AR motif",14
+"iter29","Randomized","Fused FOXA1 motif",40
+"iter29","Randomized","Fused HOXB13 motif",22
+"iter3","Randomized","Fused AR motif",16
+"iter3","Randomized","Fused FOXA1 motif",33
+"iter3","Randomized","Fused HOXB13 motif",19
+"iter30","Randomized","Fused AR motif",12
+"iter30","Randomized","Fused FOXA1 motif",35
+"iter30","Randomized","Fused HOXB13 motif",28
+"iter31","Randomized","Fused AR motif",12
+"iter31","Randomized","Fused FOXA1 motif",29
+"iter31","Randomized","Fused HOXB13 motif",15
+"iter32","Randomized","Fused AR motif",18
+"iter32","Randomized","Fused FOXA1 motif",43
+"iter32","Randomized","Fused HOXB13 motif",18
+"iter33","Randomized","Fused AR motif",14
+"iter33","Randomized","Fused FOXA1 motif",45
+"iter33","Randomized","Fused HOXB13 motif",30
+"iter34","Randomized","Fused AR motif",20
+"iter34","Randomized","Fused FOXA1 motif",44
+"iter34","Randomized","Fused HOXB13 motif",17
+"iter35","Randomized","Fused AR motif",14
+"iter35","Randomized","Fused FOXA1 motif",29
+"iter35","Randomized","Fused HOXB13 motif",21
+"iter36","Randomized","Fused AR motif",11
+"iter36","Randomized","Fused FOXA1 motif",38
+"iter36","Randomized","Fused HOXB13 motif",24
+"iter37","Randomized","Fused AR motif",14
+"iter37","Randomized","Fused FOXA1 motif",33
+"iter37","Randomized","Fused HOXB13 motif",15
+"iter38","Randomized","Fused AR motif",9
+"iter38","Randomized","Fused FOXA1 motif",34
+"iter38","Randomized","Fused HOXB13 motif",20
+"iter39","Randomized","Fused AR motif",12
+"iter39","Randomized","Fused FOXA1 motif",37
+"iter39","Randomized","Fused HOXB13 motif",27
+"iter4","Randomized","Fused AR motif",13
+"iter4","Randomized","Fused FOXA1 motif",31
+"iter4","Randomized","Fused HOXB13 motif",16
+"iter40","Randomized","Fused AR motif",11
+"iter40","Randomized","Fused FOXA1 motif",33
+"iter40","Randomized","Fused HOXB13 motif",19
+"iter41","Randomized","Fused AR motif",14
+"iter41","Randomized","Fused FOXA1 motif",31
+"iter41","Randomized","Fused HOXB13 motif",19
+"iter42","Randomized","Fused AR motif",21
+"iter42","Randomized","Fused FOXA1 motif",33
+"iter42","Randomized","Fused HOXB13 motif",19
+"iter43","Randomized","Fused AR motif",9
+"iter43","Randomized","Fused FOXA1 motif",27
+"iter43","Randomized","Fused HOXB13 motif",27
+"iter44","Randomized","Fused AR motif",12
+"iter44","Randomized","Fused FOXA1 motif",30
+"iter44","Randomized","Fused HOXB13 motif",21
+"iter45","Randomized","Fused AR motif",20
+"iter45","Randomized","Fused FOXA1 motif",42
+"iter45","Randomized","Fused HOXB13 motif",17
+"iter46","Randomized","Fused AR motif",12
+"iter46","Randomized","Fused FOXA1 motif",35
+"iter46","Randomized","Fused HOXB13 motif",23
+"iter47","Randomized","Fused AR motif",8
+"iter47","Randomized","Fused FOXA1 motif",35
+"iter47","Randomized","Fused HOXB13 motif",19
+"iter48","Randomized","Fused AR motif",18
+"iter48","Randomized","Fused FOXA1 motif",39
+"iter48","Randomized","Fused HOXB13 motif",22
+"iter49","Randomized","Fused AR motif",11
+"iter49","Randomized","Fused FOXA1 motif",33
+"iter49","Randomized","Fused HOXB13 motif",22
+"iter5","Randomized","Fused AR motif",16
+"iter5","Randomized","Fused FOXA1 motif",39
+"iter5","Randomized","Fused HOXB13 motif",17
+"iter50","Randomized","Fused AR motif",12
+"iter50","Randomized","Fused FOXA1 motif",27
+"iter50","Randomized","Fused HOXB13 motif",19
+"iter51","Randomized","Fused AR motif",13
+"iter51","Randomized","Fused FOXA1 motif",32
+"iter51","Randomized","Fused HOXB13 motif",28
+"iter52","Randomized","Fused AR motif",9
+"iter52","Randomized","Fused FOXA1 motif",44
+"iter52","Randomized","Fused HOXB13 motif",14
+"iter53","Randomized","Fused AR motif",15
+"iter53","Randomized","Fused FOXA1 motif",33
+"iter53","Randomized","Fused HOXB13 motif",19
+"iter54","Randomized","Fused AR motif",14
+"iter54","Randomized","Fused FOXA1 motif",39
+"iter54","Randomized","Fused HOXB13 motif",22
+"iter55","Randomized","Fused AR motif",14
+"iter55","Randomized","Fused FOXA1 motif",43
+"iter55","Randomized","Fused HOXB13 motif",30
+"iter56","Randomized","Fused AR motif",10
+"iter56","Randomized","Fused FOXA1 motif",30
+"iter56","Randomized","Fused HOXB13 motif",19
+"iter57","Randomized","Fused AR motif",11
+"iter57","Randomized","Fused FOXA1 motif",33
+"iter57","Randomized","Fused HOXB13 motif",14
+"iter58","Randomized","Fused AR motif",17
+"iter58","Randomized","Fused FOXA1 motif",34
+"iter58","Randomized","Fused HOXB13 motif",23
+"iter59","Randomized","Fused AR motif",18
+"iter59","Randomized","Fused FOXA1 motif",43
+"iter59","Randomized","Fused HOXB13 motif",16
+"iter6","Randomized","Fused AR motif",15
+"iter6","Randomized","Fused FOXA1 motif",36
+"iter6","Randomized","Fused HOXB13 motif",19
+"iter60","Randomized","Fused AR motif",15
+"iter60","Randomized","Fused FOXA1 motif",41
+"iter60","Randomized","Fused HOXB13 motif",15
+"iter61","Randomized","Fused AR motif",18
+"iter61","Randomized","Fused FOXA1 motif",26
+"iter61","Randomized","Fused HOXB13 motif",26
+"iter62","Randomized","Fused AR motif",15
+"iter62","Randomized","Fused FOXA1 motif",37
+"iter62","Randomized","Fused HOXB13 motif",14
+"iter63","Randomized","Fused AR motif",5
+"iter63","Randomized","Fused FOXA1 motif",30
+"iter63","Randomized","Fused HOXB13 motif",22
+"iter64","Randomized","Fused AR motif",20
+"iter64","Randomized","Fused FOXA1 motif",36
+"iter64","Randomized","Fused HOXB13 motif",25
+"iter65","Randomized","Fused AR motif",15
+"iter65","Randomized","Fused FOXA1 motif",36
+"iter65","Randomized","Fused HOXB13 motif",22
+"iter66","Randomized","Fused AR motif",11
+"iter66","Randomized","Fused FOXA1 motif",34
+"iter66","Randomized","Fused HOXB13 motif",21
+"iter67","Randomized","Fused AR motif",17
+"iter67","Randomized","Fused FOXA1 motif",43
+"iter67","Randomized","Fused HOXB13 motif",25
+"iter68","Randomized","Fused AR motif",13
+"iter68","Randomized","Fused FOXA1 motif",30
+"iter68","Randomized","Fused HOXB13 motif",18
+"iter69","Randomized","Fused AR motif",22
+"iter69","Randomized","Fused FOXA1 motif",34
+"iter69","Randomized","Fused HOXB13 motif",18
+"iter7","Randomized","Fused AR motif",17
+"iter7","Randomized","Fused FOXA1 motif",26
+"iter7","Randomized","Fused HOXB13 motif",25
+"iter70","Randomized","Fused AR motif",13
+"iter70","Randomized","Fused FOXA1 motif",39
+"iter70","Randomized","Fused HOXB13 motif",23
+"iter71","Randomized","Fused AR motif",8
+"iter71","Randomized","Fused FOXA1 motif",34
+"iter71","Randomized","Fused HOXB13 motif",19
+"iter72","Randomized","Fused AR motif",15
+"iter72","Randomized","Fused FOXA1 motif",27
+"iter72","Randomized","Fused HOXB13 motif",20
+"iter73","Randomized","Fused AR motif",11
+"iter73","Randomized","Fused FOXA1 motif",31
+"iter73","Randomized","Fused HOXB13 motif",14
+"iter74","Randomized","Fused AR motif",17
+"iter74","Randomized","Fused FOXA1 motif",39
+"iter74","Randomized","Fused HOXB13 motif",21
+"iter75","Randomized","Fused AR motif",14
+"iter75","Randomized","Fused FOXA1 motif",27
+"iter75","Randomized","Fused HOXB13 motif",10
+"iter76","Randomized","Fused AR motif",16
+"iter76","Randomized","Fused FOXA1 motif",37
+"iter76","Randomized","Fused HOXB13 motif",23
+"iter77","Randomized","Fused AR motif",11
+"iter77","Randomized","Fused FOXA1 motif",38
+"iter77","Randomized","Fused HOXB13 motif",25
+"iter78","Randomized","Fused AR motif",10
+"iter78","Randomized","Fused FOXA1 motif",30
+"iter78","Randomized","Fused HOXB13 motif",21
+"iter79","Randomized","Fused AR motif",10
+"iter79","Randomized","Fused FOXA1 motif",46
+"iter79","Randomized","Fused HOXB13 motif",27
+"iter8","Randomized","Fused AR motif",8
+"iter8","Randomized","Fused FOXA1 motif",29
+"iter8","Randomized","Fused HOXB13 motif",14
+"iter80","Randomized","Fused AR motif",20
+"iter80","Randomized","Fused FOXA1 motif",33
+"iter80","Randomized","Fused HOXB13 motif",24
+"iter81","Randomized","Fused AR motif",16
+"iter81","Randomized","Fused FOXA1 motif",27
+"iter81","Randomized","Fused HOXB13 motif",28
+"iter82","Randomized","Fused AR motif",13
+"iter82","Randomized","Fused FOXA1 motif",29
+"iter82","Randomized","Fused HOXB13 motif",24
+"iter83","Randomized","Fused AR motif",15
+"iter83","Randomized","Fused FOXA1 motif",32
+"iter83","Randomized","Fused HOXB13 motif",10
+"iter84","Randomized","Fused AR motif",10
+"iter84","Randomized","Fused FOXA1 motif",33
+"iter84","Randomized","Fused HOXB13 motif",16
+"iter85","Randomized","Fused AR motif",15
+"iter85","Randomized","Fused FOXA1 motif",39
+"iter85","Randomized","Fused HOXB13 motif",26
+"iter86","Randomized","Fused AR motif",13
+"iter86","Randomized","Fused FOXA1 motif",37
+"iter86","Randomized","Fused HOXB13 motif",22
+"iter87","Randomized","Fused AR motif",15
+"iter87","Randomized","Fused FOXA1 motif",37
+"iter87","Randomized","Fused HOXB13 motif",21
+"iter88","Randomized","Fused AR motif",16
+"iter88","Randomized","Fused FOXA1 motif",40
+"iter88","Randomized","Fused HOXB13 motif",28
+"iter89","Randomized","Fused AR motif",7
+"iter89","Randomized","Fused FOXA1 motif",28
+"iter89","Randomized","Fused HOXB13 motif",27
+"iter9","Randomized","Fused AR motif",9
+"iter9","Randomized","Fused FOXA1 motif",34
+"iter9","Randomized","Fused HOXB13 motif",23
+"iter90","Randomized","Fused AR motif",10
+"iter90","Randomized","Fused FOXA1 motif",26
+"iter90","Randomized","Fused HOXB13 motif",20
+"iter91","Randomized","Fused AR motif",14
+"iter91","Randomized","Fused FOXA1 motif",38
+"iter91","Randomized","Fused HOXB13 motif",15
+"iter92","Randomized","Fused AR motif",10
+"iter92","Randomized","Fused FOXA1 motif",41
+"iter92","Randomized","Fused HOXB13 motif",21
+"iter93","Randomized","Fused AR motif",13
+"iter93","Randomized","Fused FOXA1 motif",34
+"iter93","Randomized","Fused HOXB13 motif",24
+"iter94","Randomized","Fused AR motif",15
+"iter94","Randomized","Fused FOXA1 motif",39
+"iter94","Randomized","Fused HOXB13 motif",19
+"iter95","Randomized","Fused AR motif",9
+"iter95","Randomized","Fused FOXA1 motif",28
+"iter95","Randomized","Fused HOXB13 motif",23
+"iter96","Randomized","Fused AR motif",12
+"iter96","Randomized","Fused FOXA1 motif",38
+"iter96","Randomized","Fused HOXB13 motif",23
+"iter97","Randomized","Fused AR motif",12
+"iter97","Randomized","Fused FOXA1 motif",37
+"iter97","Randomized","Fused HOXB13 motif",21
+"iter98","Randomized","Fused AR motif",15
+"iter98","Randomized","Fused FOXA1 motif",34
+"iter98","Randomized","Fused HOXB13 motif",26
+"iter99","Randomized","Fused AR motif",14
+"iter99","Randomized","Fused FOXA1 motif",43
+"iter99","Randomized","Fused HOXB13 motif",26
+"obs","Observed","Fused AR motif",16
+"obs","Observed","Fused FOXA1 motif",34
+"obs","Observed","Fused HOXB13 motif",16
+"observed","Observed","New_combination",15
+"iter1","Randomized","New_combination",10
+"iter2","Randomized","New_combination",12
+"iter3","Randomized","New_combination",10
+"iter4","Randomized","New_combination",10
+"iter5","Randomized","New_combination",18
+"iter6","Randomized","New_combination",11
+"iter7","Randomized","New_combination",12
+"iter8","Randomized","New_combination",10
+"iter9","Randomized","New_combination",13
+"iter10","Randomized","New_combination",18
+"iter11","Randomized","New_combination",15
+"iter12","Randomized","New_combination",18
+"iter13","Randomized","New_combination",12
+"iter14","Randomized","New_combination",18
+"iter15","Randomized","New_combination",17
+"iter16","Randomized","New_combination",14
+"iter17","Randomized","New_combination",11
+"iter18","Randomized","New_combination",17
+"iter19","Randomized","New_combination",14
+"iter20","Randomized","New_combination",22
+"iter21","Randomized","New_combination",22
+"iter22","Randomized","New_combination",17
+"iter23","Randomized","New_combination",11
+"iter24","Randomized","New_combination",17
+"iter25","Randomized","New_combination",14
+"iter26","Randomized","New_combination",16
+"iter27","Randomized","New_combination",13
+"iter28","Randomized","New_combination",14
+"iter29","Randomized","New_combination",15
+"iter30","Randomized","New_combination",19
+"iter31","Randomized","New_combination",16
+"iter32","Randomized","New_combination",15
+"iter33","Randomized","New_combination",12
+"iter34","Randomized","New_combination",15
+"iter35","Randomized","New_combination",11
+"iter36","Randomized","New_combination",14
+"iter37","Randomized","New_combination",15
+"iter38","Randomized","New_combination",19
+"iter39","Randomized","New_combination",15
+"iter40","Randomized","New_combination",15
+"iter41","Randomized","New_combination",9
+"iter42","Randomized","New_combination",13
+"iter43","Randomized","New_combination",15
+"iter44","Randomized","New_combination",9
+"iter45","Randomized","New_combination",14
+"iter46","Randomized","New_combination",15
+"iter47","Randomized","New_combination",13
+"iter48","Randomized","New_combination",15
+"iter49","Randomized","New_combination",16
+"iter50","Randomized","New_combination",11
+"iter51","Randomized","New_combination",18
+"iter52","Randomized","New_combination",11
+"iter53","Randomized","New_combination",17
+"iter54","Randomized","New_combination",13
+"iter55","Randomized","New_combination",15
+"iter56","Randomized","New_combination",11
+"iter57","Randomized","New_combination",13
+"iter58","Randomized","New_combination",10
+"iter59","Randomized","New_combination",14
+"iter60","Randomized","New_combination",13
+"iter61","Randomized","New_combination",16
+"iter62","Randomized","New_combination",15
+"iter63","Randomized","New_combination",16
+"iter64","Randomized","New_combination",11
+"iter65","Randomized","New_combination",14
+"iter66","Randomized","New_combination",18
+"iter67","Randomized","New_combination",13
+"iter68","Randomized","New_combination",7
+"iter69","Randomized","New_combination",11
+"iter70","Randomized","New_combination",12
+"iter71","Randomized","New_combination",12
+"iter72","Randomized","New_combination",15
+"iter73","Randomized","New_combination",16
+"iter74","Randomized","New_combination",22
+"iter75","Randomized","New_combination",11
+"iter76","Randomized","New_combination",15
+"iter77","Randomized","New_combination",18
+"iter78","Randomized","New_combination",20
+"iter79","Randomized","New_combination",14
+"iter80","Randomized","New_combination",13
+"iter81","Randomized","New_combination",22
+"iter82","Randomized","New_combination",9
+"iter83","Randomized","New_combination",7
+"iter84","Randomized","New_combination",11
+"iter85","Randomized","New_combination",15
+"iter86","Randomized","New_combination",11
+"iter87","Randomized","New_combination",12
+"iter88","Randomized","New_combination",20
+"iter89","Randomized","New_combination",15
+"iter90","Randomized","New_combination",13
+"iter91","Randomized","New_combination",16
+"iter92","Randomized","New_combination",13
+"iter93","Randomized","New_combination",13
+"iter94","Randomized","New_combination",14
+"iter95","Randomized","New_combination",18
+"iter96","Randomized","New_combination",16
+"iter97","Randomized","New_combination",14
+"iter98","Randomized","New_combination",11
+"iter99","Randomized","New_combination",11
+"iter100","Randomized","New_combination",23

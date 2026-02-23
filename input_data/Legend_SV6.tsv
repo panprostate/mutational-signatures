@@ -1,0 +1,8 @@
+level	color
+simple_deletion	#e41a1c
+simple_tandem_duplication	#4daf4a
+simple_inversion	#984ea3
+simple_translocation	#ff7f00
+cSV_small_cluster	#f781bf
+cSV_large_cluster	#737373
+SVs.no_SV6	#969696

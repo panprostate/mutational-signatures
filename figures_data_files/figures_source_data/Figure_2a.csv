@@ -1,0 +1,277 @@
+"class","SV_group","variable","value"
+"Del    <50kb early","Deletion","cSV1",0.137246976782976
+"Del    <50kb mid","Deletion","cSV1",0.701054605169906
+"Del    <50kb late","Deletion","cSV1",0.949516146170916
+"Del    <500kb early","Deletion","cSV1",3.82581115838466e-19
+"Del    <500kb mid","Deletion","cSV1",0.212213380859755
+"Del    <500kb late","Deletion","cSV1",0.660685412123475
+"Del    <5Mb early","Deletion","cSV1",1.98089549891385e-19
+"Del    <5Mb mid","Deletion","cSV1",0.24926328160524
+"Del    <5Mb late","Deletion","cSV1",0.804150118217009
+"Del    >5Mb","Deletion","cSV1",0.459640912356395
+"Del    At fragile site","Deletion","cSV1",0.453273675853554
+"TD    <50kb early","Tandem duplication","cSV1",5.45532331843589e-19
+"TD    <50kb mid","Tandem duplication","cSV1",3.82581115838357e-19
+"TD    <50kb late","Tandem duplication","cSV1",8.8884147171067e-19
+"TD    <500kb early","Tandem duplication","cSV1",3.11027483313597e-19
+"TD    <500kb mid","Tandem duplication","cSV1",1.93443922548707e-19
+"TD    <500kb late","Tandem duplication","cSV1",0.0288273801297668
+"TD    <5Mb early","Tandem duplication","cSV1",2.00594573382218e-19
+"TD    <5Mb mid","Tandem duplication","cSV1",1.17969806314026e-19
+"TD    <5Mb late","Tandem duplication","cSV1",0.0295154581786203
+"TD    >5Mb","Tandem duplication","cSV1",0.0874775758655509
+"TD    At fragile site","Tandem duplication","cSV1",0.100525267297606
+"Trans    Unbalanced","Unbalanced translocation","cSV1",1.59359521975977e-19
+"Trans    Balanced","Balanced translocation","cSV1",0.0622180004450049
+"Inv    Foldback","Foldback","cSV1",0.101832451371348
+"Inv    Unbalanced","Unbalanced inversion","cSV1",0.422824422966509
+"Inv    <100kb balanced","Balanced inversion","cSV1",0.440743498073572
+"Inv    >100kb balanced","Balanced inversion","cSV1",0.613228771382556
+"L2J    <100kb Dup-invDup","Local 2-jumps","cSV1",3.43685369061525e-17
+"L2J    >100kb Dup-invDup","Local 2-jumps","cSV1",0.149106548239714
+"L2J    <100kb Loss-invDup","Local 2-jumps","cSV1",0.128322493273288
+"L2J    >100kb Loss-invDup","Local 2-jumps","cSV1",0.393491807924645
+"L2J    Dup-Trp-Dup","Local 2-jumps","cSV1",0.400751773414019
+"Trans + fb","Trans plus","cSV1",0.211380611423738
+"Trans + ins","Trans plus","cSV1",0.512456606232528
+"Trans + dup","Trans plus","cSV1",2.29123579374327e-17
+"TmpIns    <5kb ins bridge","Templated insertion","cSV1",1.57413146135064e-18
+"TmpIns    >5kb ins bridge","Templated insertion","cSV1",7.63745264581232e-18
+"TmpIns    <5kb ins cycle","Templated insertion","cSV1",2.19373639826466e-18
+"TmpIns    >5kb ins cycle","Templated insertion","cSV1",2.82481125256036e-18
+"TmpIns    <5kb ins chain","Templated insertion","cSV1",5.42661109044536e-18
+"TmpIns    >5kb ins chain","Templated insertion","cSV1",0.0253151943014044
+"Chrplxy    Cycle","Chromoplexy","cSV1",0.196356995340476
+"Chrplxy    Chain","Chromoplexy","cSV1",4.48285263993329e-18
+"Chromothripsis","Chromothripsis","cSV1",0.478048221439301
+"SVs at ARBS tumour","ARBS","cSV1",3.55475299839567e-20
+"Del    <50kb early","Deletion","cSV2",2.02214816313922e-19
+"Del    <50kb mid","Deletion","cSV2",0.00618368661276749
+"Del    <50kb late","Deletion","cSV2",9.35903138035932e-20
+"Del    <500kb early","Deletion","cSV2",3.52656636985353e-19
+"Del    <500kb mid","Deletion","cSV2",1.95356554301236e-19
+"Del    <500kb late","Deletion","cSV2",3.6137248542795e-19
+"Del    <5Mb early","Deletion","cSV2",1.82595511368976e-19
+"Del    <5Mb mid","Deletion","cSV2",1.29395457682167e-19
+"Del    <5Mb late","Deletion","cSV2",2.77897554583482e-19
+"Del    >5Mb","Deletion","cSV2",0.00187198948171618
+"Del    At fragile site","Deletion","cSV2",7.72690761524801e-19
+"TD    <50kb early","Tandem duplication","cSV2",5.02862241627125e-19
+"TD    <50kb mid","Tandem duplication","cSV2",3.52656636985253e-19
+"TD    <50kb late","Tandem duplication","cSV2",8.1931865230626e-19
+"TD    <500kb early","Tandem duplication","cSV2",2.86699739570269e-19
+"TD    <500kb mid","Tandem duplication","cSV2",1.78313252659564e-19
+"TD    <500kb late","Tandem duplication","cSV2",3.64141623247306e-19
+"TD    <5Mb early","Tandem duplication","cSV2",1.84904598574994e-19
+"TD    <5Mb mid","Tandem duplication","cSV2",1.08742521358748e-19
+"TD    <5Mb late","Tandem duplication","cSV2",2.39699782263668e-19
+"TD    >5Mb","Tandem duplication","cSV2",6.19159372427e-19
+"TD    At fragile site","Tandem duplication","cSV2",0.029260126276169
+"Trans    Unbalanced","Unbalanced translocation","cSV2",1.46894843381057e-19
+"Trans    Balanced","Balanced translocation","cSV2",1.92149292389753e-10
+"Inv    Foldback","Foldback","cSV2",1.94383258442866e-15
+"Inv    Unbalanced","Unbalanced inversion","cSV2",0.0204127656536543
+"Inv    <100kb balanced","Balanced inversion","cSV2",2.02214816313939e-18
+"Inv    >100kb balanced","Balanced inversion","cSV2",5.4805496586535e-05
+"L2J    <100kb Dup-invDup","Local 2-jumps","cSV2",3.16803212225147e-17
+"L2J    >100kb Dup-invDup","Local 2-jumps","cSV2",3.80163854670193e-18
+"L2J    <100kb Loss-invDup","Local 2-jumps","cSV2",0.50666659199567
+"L2J    >100kb Loss-invDup","Local 2-jumps","cSV2",0.168829386762464
+"L2J    Dup-Trp-Dup","Local 2-jumps","cSV2",0.00250358922925959
+"Trans + fb","Trans plus","cSV2",8.64008760614057e-18
+"Trans + ins","Trans plus","cSV2",1.61086379097542e-18
+"Trans + dup","Trans plus","cSV2",2.1120214148341e-17
+"TmpIns    <5kb ins bridge","Templated insertion","cSV2",1.45100707889394e-18
+"TmpIns    >5kb ins bridge","Templated insertion","cSV2",7.04007138278167e-18
+"TmpIns    <5kb ins cycle","Templated insertion","cSV2",2.02214816313888e-18
+"TmpIns    >5kb ins cycle","Templated insertion","cSV2",2.60386201828877e-18
+"TmpIns    <5kb ins chain","Templated insertion","cSV2",5.00215598250254e-18
+"TmpIns    >5kb ins chain","Templated insertion","cSV2",4.63614456914861e-18
+"Chrplxy    Cycle","Chromoplexy","cSV2",1.92001946803136e-18
+"Chrplxy    Chain","Chromoplexy","cSV2",0.366457101888143
+"Chromothripsis","Chromothripsis","cSV2",0.101822970636708
+"SVs at ARBS tumour","ARBS","cSV2",0.999743903439876
+"Del    <50kb early","Deletion","cSV3",0.360713726116824
+"Del    <50kb mid","Deletion","cSV3",0.129619204751307
+"Del    <50kb late","Deletion","cSV3",9.63819786021783e-20
+"Del    <500kb early","Deletion","cSV3",0.937252150749232
+"Del    <500kb mid","Deletion","cSV3",0.728525481677293
+"Del    <500kb late","Deletion","cSV3",0.297767412101515
+"Del    <5Mb early","Deletion","cSV3",0.977459356965045
+"Del    <5Mb mid","Deletion","cSV3",0.719487803803748
+"Del    <5Mb late","Deletion","cSV3",0.172028187691178
+"Del    >5Mb","Deletion","cSV3",0.34534755333192
+"Del    At fragile site","Deletion","cSV3",0.478408746891151
+"TD    <50kb early","Tandem duplication","cSV3",5.17861900902059e-19
+"TD    <50kb mid","Tandem duplication","cSV3",3.63175878554687e-19
+"TD    <50kb late","Tandem duplication","cSV3",8.43757752331799e-19
+"TD    <500kb early","Tandem duplication","cSV3",2.95251581509826e-19
+"TD    <500kb mid","Tandem duplication","cSV3",1.83632081182947e-19
+"TD    <500kb late","Tandem duplication","cSV3",3.75003445480882e-19
+"TD    <5Mb early","Tandem duplication","cSV3",1.90420037491264e-19
+"TD    <5Mb mid","Tandem duplication","cSV3",1.11986154771749e-19
+"TD    <5Mb late","Tandem duplication","cSV3",2.46849682901658e-19
+"TD    >5Mb","Tandem duplication","cSV3",6.37628008276922e-19
+"TD    At fragile site","Tandem duplication","cSV3",0.345791480585616
+"Trans    Unbalanced","Unbalanced translocation","cSV3",1.51276505827677e-19
+"Trans    Balanced","Balanced translocation","cSV3",0.578122621781405
+"Inv    Foldback","Foldback","cSV3",0.31802016206633
+"Inv    Unbalanced","Unbalanced inversion","cSV3",0.142341123302481
+"Inv    <100kb balanced","Balanced inversion","cSV3",0.542285743349577
+"Inv    >100kb balanced","Balanced inversion","cSV3",0.386716423120858
+"L2J    <100kb Dup-invDup","Local 2-jumps","cSV3",3.26252997568358e-17
+"L2J    >100kb Dup-invDup","Local 2-jumps","cSV3",0.275516150584252
+"L2J    <100kb Loss-invDup","Local 2-jumps","cSV3",0.273224611115407
+"L2J    >100kb Loss-invDup","Local 2-jumps","cSV3",0.308885123951045
+"L2J    Dup-Trp-Dup","Local 2-jumps","cSV3",0.349537687762631
+"Trans + fb","Trans plus","cSV3",0.27884310845018
+"Trans + ins","Trans plus","cSV3",0.32090178587661
+"Trans + dup","Trans plus","cSV3",2.17501998378883e-17
+"TmpIns    <5kb ins bridge","Templated insertion","cSV3",1
+"TmpIns    >5kb ins bridge","Templated insertion","cSV3",1
+"TmpIns    <5kb ins cycle","Templated insertion","cSV3",2.08246594192532e-18
+"TmpIns    >5kb ins cycle","Templated insertion","cSV3",2.6815314868631e-18
+"TmpIns    <5kb ins chain","Templated insertion","cSV3",0.487505036709848
+"TmpIns    >5kb ins chain","Templated insertion","cSV3",0.25315438184842
+"Chrplxy    Cycle","Chromoplexy","cSV3",0.803643004659524
+"Chrplxy    Chain","Chromoplexy","cSV3",0.598413062532352
+"Chromothripsis","Chromothripsis","cSV3",0.420128807923991
+"SVs at ARBS tumour","ARBS","cSV3",3.37444920774059e-20
+"Del    <50kb early","Deletion","cSV4",0.0104182195121052
+"Del    <50kb mid","Deletion","cSV4",0.00480405880592164
+"Del    <50kb late","Deletion","cSV4",9.25292902071782e-20
+"Del    <500kb early","Deletion","cSV4",0.0546716692968636
+"Del    <500kb mid","Deletion","cSV4",0.0255568201204672
+"Del    <500kb late","Deletion","cSV4",0.00642722392131212
+"Del    <5Mb early","Deletion","cSV4",0.0192599722222891
+"Del    <5Mb mid","Deletion","cSV4",0.0242675387949009
+"Del    <5Mb late","Deletion","cSV4",0.020341675909062
+"Del    >5Mb","Deletion","cSV4",0.0152784880951498
+"Del    At fragile site","Deletion","cSV4",0.0162696019519811
+"TD    <50kb early","Tandem duplication","cSV4",4.97161345001944e-19
+"TD    <50kb mid","Tandem duplication","cSV4",0.0266631641623685
+"TD    <50kb late","Tandem duplication","cSV4",0.0424508918772218
+"TD    <500kb early","Tandem duplication","cSV4",1
+"TD    <500kb mid","Tandem duplication","cSV4",1
+"TD    <500kb late","Tandem duplication","cSV4",0.9674623621212
+"TD    <5Mb early","Tandem duplication","cSV4",1
+"TD    <5Mb mid","Tandem duplication","cSV4",0.998906471472256
+"TD    <5Mb late","Tandem duplication","cSV4",0.968024131873277
+"TD    >5Mb","Tandem duplication","cSV4",0.282580800910358
+"TD    At fragile site","Tandem duplication","cSV4",0.402341534458727
+"Trans    Unbalanced","Unbalanced translocation","cSV4",1.45229511909404e-19
+"Trans    Balanced","Balanced translocation","cSV4",6.57087372065665e-19
+"Inv    Foldback","Foldback","cSV4",0.0486242618970446
+"Inv    Unbalanced","Unbalanced inversion","cSV4",0.0362136775875076
+"Inv    <100kb balanced","Balanced inversion","cSV4",0.0169707585768512
+"Inv    >100kb balanced","Balanced inversion","cSV4",3.69208228704879e-19
+"L2J    <100kb Dup-invDup","Local 2-jumps","cSV4",0.130356100348139
+"L2J    >100kb Dup-invDup","Local 2-jumps","cSV4",0.561763195024356
+"L2J    <100kb Loss-invDup","Local 2-jumps","cSV4",5.07910779488605e-18
+"L2J    >100kb Loss-invDup","Local 2-jumps","cSV4",0.0464303850873983
+"L2J    Dup-Trp-Dup","Local 2-jumps","cSV4",0.247206949594091
+"Trans + fb","Trans plus","cSV4",0.116599563584626
+"Trans + ins","Trans plus","cSV4",1.59260159670153e-18
+"Trans + dup","Trans plus","cSV4",0.434854088207072
+"TmpIns    <5kb ins bridge","Templated insertion","cSV4",1.43455716344112e-18
+"TmpIns    >5kb ins bridge","Templated insertion","cSV4",6.96025883002911e-18
+"TmpIns    <5kb ins cycle","Templated insertion","cSV4",0.101099723072546
+"TmpIns    >5kb ins cycle","Templated insertion","cSV4",0.642115997190321
+"TmpIns    <5kb ins chain","Templated insertion","cSV4",0.151290652465192
+"TmpIns    >5kb ins chain","Templated insertion","cSV4",0.114706181989222
+"Chrplxy    Cycle","Chromoplexy","cSV4",1.89825240818975e-18
+"Chrplxy    Chain","Chromoplexy","cSV4",0.0145728018920301
+"Chromothripsis","Chromothripsis","cSV4",2.86474067699367e-19
+"SVs at ARBS tumour","ARBS","cSV4",0.000256096560123551
+"Del    <50kb early","Deletion","cSV5",0.266700701464898
+"Del    <50kb mid","Deletion","cSV5",0.133652744092049
+"Del    <50kb late","Deletion","cSV5",0.0504838538290837
+"Del    <500kb early","Deletion","cSV5",1.8348366694341e-19
+"Del    <500kb mid","Deletion","cSV5",0.00314504256037545
+"Del    <500kb late","Deletion","cSV5",1.88018434377369e-19
+"Del    <5Mb early","Deletion","cSV5",0.0032806708126663
+"Del    <5Mb mid","Deletion","cSV5",0.00698137579610512
+"Del    <5Mb late","Deletion","cSV5",1.44587275559205e-19
+"Del    >5Mb","Deletion","cSV5",8.19367825041386e-20
+"Del    At fragile site","Deletion","cSV5",0.0124364298304102
+"TD    <50kb early","Tandem duplication","cSV5",1
+"TD    <50kb mid","Tandem duplication","cSV5",0.973336835837631
+"TD    <50kb late","Tandem duplication","cSV5",0.957549108122778
+"TD    <500kb early","Tandem duplication","cSV5",1.49166963020346e-19
+"TD    <500kb mid","Tandem duplication","cSV5",9.27745745614378e-20
+"TD    <500kb late","Tandem duplication","cSV5",1.89459188663778e-19
+"TD    <5Mb early","Tandem duplication","cSV5",9.62039849051476e-20
+"TD    <5Mb mid","Tandem duplication","cSV5",0.00109352852774435
+"TD    <5Mb late","Tandem duplication","cSV5",0.00246040994810313
+"TD    >5Mb","Tandem duplication","cSV5",3.22142333819184e-19
+"TD    At fragile site","Tandem duplication","cSV5",0.0787403482924286
+"Trans    Unbalanced","Unbalanced translocation","cSV5",0.000732439462937589
+"Trans    Balanced","Balanced translocation","cSV5",3.45796141547184e-19
+"Inv    Foldback","Foldback","cSV5",0.0215448861130169
+"Inv    Unbalanced","Unbalanced inversion","cSV5",0.00748460449299793
+"Inv    <100kb balanced","Balanced inversion","cSV5",1.05210315406911e-18
+"Inv    >100kb balanced","Balanced inversion","cSV5",1.94298028452842e-19
+"L2J    <100kb Dup-invDup","Local 2-jumps","cSV5",1.64829494137482e-17
+"L2J    >100kb Dup-invDup","Local 2-jumps","cSV5",0.0136141061516787
+"L2J    <100kb Loss-invDup","Local 2-jumps","cSV5",0.00782892435606294
+"L2J    >100kb Loss-invDup","Local 2-jumps","cSV5",1.62127371282779e-18
+"L2J    Dup-Trp-Dup","Local 2-jumps","cSV5",6.18110603015595e-18
+"Trans + fb","Trans plus","cSV5",0.0834223269248768
+"Trans + ins","Trans plus","cSV5",8.38116071885551e-19
+"Trans + dup","Trans plus","cSV5",0.565145911792929
+"TmpIns    <5kb ins bridge","Templated insertion","cSV5",7.54944247958004e-19
+"TmpIns    >5kb ins bridge","Templated insertion","cSV5",3.66287764749992e-18
+"TmpIns    <5kb ins cycle","Templated insertion","cSV5",0.898900276927454
+"TmpIns    >5kb ins cycle","Templated insertion","cSV5",0.24264764285768
+"TmpIns    <5kb ins chain","Templated insertion","cSV5",2.60257096006562e-18
+"TmpIns    >5kb ins chain","Templated insertion","cSV5",2.41213893859736e-18
+"Chrplxy    Cycle","Chromoplexy","cSV5",9.98966631136339e-19
+"Chrplxy    Chain","Chromoplexy","cSV5",0.0205570336874747
+"Chromothripsis","Chromothripsis","cSV5",1.50758683662343e-19
+"SVs at ARBS tumour","ARBS","cSV5",1.70483876025681e-20
+"Del    <50kb early","Deletion","cSV6",0.224920376123197
+"Del    <50kb mid","Deletion","cSV6",0.0246857005680482
+"Del    <50kb late","Deletion","cSV6",5.51837408357006e-20
+"Del    <500kb early","Deletion","cSV6",0.0080761799539043
+"Del    <500kb mid","Deletion","cSV6",0.0305592747821092
+"Del    <500kb late","Deletion","cSV6",0.0351199518536978
+"Del    <5Mb early","Deletion","cSV6",1.07663955463316e-19
+"Del    <5Mb mid","Deletion","cSV6",5.20667806742221e-15
+"Del    <5Mb late","Deletion","cSV6",0.00348001818275076
+"Del    >5Mb","Deletion","cSV6",0.177861056734819
+"Del    At fragile site","Deletion","cSV6",0.0396115454729035
+"TD    <50kb early","Tandem duplication","cSV6",2.96503115442544e-19
+"TD    <50kb mid","Tandem duplication","cSV6",2.07937249790873e-19
+"TD    <50kb late","Tandem duplication","cSV6",4.83095593264143e-19
+"TD    <500kb early","Tandem duplication","cSV6",1.6904702509397e-19
+"TD    <500kb mid","Tandem duplication","cSV6",1.05139003412107e-19
+"TD    <500kb late","Tandem duplication","cSV6",0.00371025774903321
+"TD    <5Mb early","Tandem duplication","cSV6",1.09025464627729e-19
+"TD    <5Mb mid","Tandem duplication","cSV6",6.41179505934235e-20
+"TD    <5Mb late","Tandem duplication","cSV6",1.41334398029385e-19
+"TD    >5Mb","Tandem duplication","cSV6",0.629941623224091
+"TD    At fragile site","Tandem duplication","cSV6",0.043341243089453
+"Trans    Unbalanced","Unbalanced translocation","cSV6",0.999267560537062
+"Trans    Balanced","Balanced translocation","cSV6",0.35965937758144
+"Inv    Foldback","Foldback","cSV6",0.509978238552259
+"Inv    Unbalanced","Unbalanced inversion","cSV6",0.37072340599685
+"Inv    <100kb balanced","Balanced inversion","cSV6",1.1923210386948e-18
+"Inv    >100kb balanced","Balanced inversion","cSV6",2.20192883373891e-19
+"L2J    <100kb Dup-invDup","Local 2-jumps","cSV6",0.869643899651861
+"L2J    >100kb Dup-invDup","Local 2-jumps","cSV6",2.24156355274614e-18
+"L2J    <100kb Loss-invDup","Local 2-jumps","cSV6",0.0839573792595714
+"L2J    >100kb Loss-invDup","Local 2-jumps","cSV6",0.0823632962744471
+"L2J    Dup-Trp-Dup","Local 2-jumps","cSV6",7.00488610233182e-18
+"Trans + fb","Trans plus","cSV6",0.30975438961658
+"Trans + ins","Trans plus","cSV6",0.166641607890863
+"Trans + dup","Trans plus","cSV6",1.24531308485879e-17
+"TmpIns    <5kb ins bridge","Templated insertion","cSV6",8.55558607918419e-19
+"TmpIns    >5kb ins bridge","Templated insertion","cSV6",4.15104361619675e-18
+"TmpIns    <5kb ins cycle","Templated insertion","cSV6",1.1923210386945e-18
+"TmpIns    >5kb ins cycle","Templated insertion","cSV6",0.115236359951999
+"TmpIns    <5kb ins chain","Templated insertion","cSV6",0.361204310824959
+"TmpIns    >5kb ins chain","Templated insertion","cSV6",0.606824241860954
+"Chrplxy    Cycle","Chromoplexy","cSV6",1.13210280441729e-18
+"Chrplxy    Chain","Chromoplexy","cSV6",2.43648212255025e-18
+"Chromothripsis","Chromothripsis","cSV6",1.70850880544682e-19
+"SVs at ARBS tumour","ARBS","cSV6",1.93204926111553e-20

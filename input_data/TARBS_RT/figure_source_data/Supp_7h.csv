@@ -1,0 +1,9 @@
+"ChromHMM_label","Sites","Seq_proportion"
+"Enhancer","NARBS",0.538185045892738
+"Enhancer","TARBS",0.970435467730608
+"Promoter","NARBS",0.33826410438172
+"Promoter","TARBS",0.0149395120547967
+"Repressed","NARBS",0.0152938340507159
+"Repressed","TARBS",0.000268250554192871
+"Heterochromatin","NARBS",0.108257015674827
+"Heterochromatin","TARBS",0.0143567696604025

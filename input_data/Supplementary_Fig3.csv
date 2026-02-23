@@ -1,0 +1,138 @@
+"Var1","Freq","country","Percentage"
+"Balanced inversion",202,"Germany",1.3485546431671
+"Balanced translocation",142,"Germany",0.947993858067962
+"Chromoplexy chain",48,"Germany",0.320448628079311
+"Chromoplexy cycle",64,"Germany",0.427264837439081
+"Chromothripsis",3687,"Germany",24.6144602443421
+"Complex unclassified",6924,"Germany",46.2247146004406
+"Deletion",1830,"Germany",12.2171039455237
+"Foldback",62,"Germany",0.41391281126911
+"l2j Dup-InvDup",20,"Germany",0.133520261699713
+"l2j Dup-Trp-Dup",2,"Germany",0.0133520261699713
+"l2j Loss-InvDup",58,"Germany",0.387208758929168
+"Other",216,"Germany",1.4420188263569
+"Tandem duplication",838,"Germany",5.59449896521797
+"Templated insertion bridge",53,"Germany",0.353828693504239
+"Templated insertion chain",60,"Germany",0.400560785099139
+"Templated insertion cycle",74,"Germany",0.494024968288938
+"Trans + dup",6,"Germany",0.0400560785099139
+"Trans + fb",18,"Germany",0.120168235529742
+"Trans + ins",62,"Germany",0.41391281126911
+"Unbalanced inversion",154,"Germany",1.02810601508779
+"Unbalanced translocation",459,"Germany",3.06429000600841
+"Balanced inversion",226,"Australia",2.05342540432491
+"Balanced translocation",112,"Australia",1.01762674904597
+"Chromoplexy chain",19,"Australia",0.172633109213156
+"Chromoplexy cycle",56,"Australia",0.508813374522987
+"Chromothripsis",2497,"Australia",22.6876249318554
+"Complex unclassified",4660,"Australia",42.3405415228057
+"Deletion",1881,"Australia",17.0906778121025
+"Foldback",26,"Australia",0.23623478102853
+"l2j Dup-InvDup",16,"Australia",0.145375249863711
+"l2j Dup-Trp-Dup",12,"Australia",0.109031437397783
+"l2j Loss-InvDup",30,"Australia",0.272578593494458
+"Other",113,"Australia",1.02671270216246
+"Tandem duplication",879,"Australia",7.98655278938761
+"Templated insertion bridge",57,"Australia",0.517899327639469
+"Templated insertion chain",16,"Australia",0.145375249863711
+"Templated insertion cycle",22,"Australia",0.199890968562602
+"Trans + dup",4,"Australia",0.0363438124659277
+"Trans + fb",4,"Australia",0.0363438124659277
+"Trans + ins",42,"Australia",0.381610030892241
+"Unbalanced inversion",144,"Australia",1.3083772487734
+"Unbalanced translocation",190,"Australia",1.72633109213156
+"Balanced inversion",296,"UK",2.01209978927333
+"Balanced translocation",132,"UK",0.897287743865135
+"Chromoplexy chain",22,"UK",0.149547957310856
+"Chromoplexy cycle",109,"UK",0.740942152131058
+"Chromothripsis",3919,"UK",26.639929304602
+"Complex unclassified",6794,"UK",46.1831282713616
+"Deletion",2172,"UK",14.7644619672354
+"Foldback",33,"UK",0.224321935966284
+"l2j Dup-InvDup",20,"UK",0.135952688464414
+"l2j Dup-Trp-Dup",6,"UK",0.0407858065393243
+"l2j Loss-InvDup",36,"UK",0.244714839235946
+"Other",136,"UK",0.924478281558018
+"Tandem duplication",551,"UK",3.74549656719462
+"Templated insertion bridge",54,"UK",0.367072258853919
+"Templated insertion chain",16,"UK",0.108762150771532
+"Templated insertion cycle",20,"UK",0.135952688464414
+"Trans + fb",8,"UK",0.0543810753857658
+"Trans + ins",50,"UK",0.339881721161036
+"Unbalanced inversion",158,"UK",1.07402623886887
+"Unbalanced translocation",179,"UK",1.21677656175651
+"Balanced inversion",406,"Canada",1.81363352095059
+"Balanced translocation",158,"Canada",0.705798266773877
+"Chromoplexy chain",48,"Canada",0.214419726614849
+"Chromoplexy cycle",97,"Canada",0.433306530867507
+"Chromothripsis",4736,"Canada",21.1560796926651
+"Complex unclassified",10799,"Canada",48.2399714107031
+"Deletion",3771,"Canada",16.845349772179
+"Foldback",67,"Canada",0.299294201733226
+"l2j Dup-InvDup",20,"Canada",0.0893415527561869
+"l2j Dup-Trp-Dup",6,"Canada",0.0268024658268561
+"l2j Loss-InvDup",56,"Canada",0.250156347717323
+"Other",248,"Canada",1.10783525417672
+"Tandem duplication",1024,"Canada",4.57428750111677
+"Templated insertion bridge",68,"Canada",0.303761279371035
+"Templated insertion chain",37,"Canada",0.165281872598946
+"Templated insertion cycle",14,"Canada",0.0625390869293308
+"Trans + dup",4,"Canada",0.0178683105512374
+"Trans + fb",12,"Canada",0.0536049316537121
+"Trans + ins",66,"Canada",0.294827124095417
+"Unbalanced inversion",371,"Canada",1.65728580362727
+"Unbalanced translocation",378,"Canada",1.68855534709193
+"Balanced inversion",26,"Denmark",1.10779718789945
+"Balanced translocation",8,"Denmark",0.34086067319983
+"Chromoplexy chain",7,"Denmark",0.298253089049851
+"Chromothripsis",506,"Denmark",21.5594375798892
+"Complex unclassified",1031,"Denmark",43.928419258628
+"Deletion",239,"Denmark",10.1832126118449
+"Foldback",9,"Denmark",0.383468257349808
+"l2j Dup-InvDup",4,"Denmark",0.170430336599915
+"l2j Dup-Trp-Dup",2,"Denmark",0.0852151682999574
+"l2j Loss-InvDup",4,"Denmark",0.170430336599915
+"Other",17,"Denmark",0.724328930549638
+"Tandem duplication",432,"Denmark",18.4064763527908
+"Templated insertion chain",4,"Denmark",0.170430336599915
+"Templated insertion cycle",6,"Denmark",0.255645504899872
+"Trans + ins",4,"Denmark",0.170430336599915
+"Unbalanced inversion",26,"Denmark",1.10779718789945
+"Unbalanced translocation",22,"Denmark",0.937366851299531
+"Balanced inversion",14,"Finland",1.16086235489221
+"Balanced translocation",8,"Finland",0.66334991708126
+"Chromoplexy chain",3,"Finland",0.248756218905473
+"Chromoplexy cycle",4,"Finland",0.33167495854063
+"Chromothripsis",150,"Finland",12.4378109452736
+"Complex unclassified",526,"Finland",43.6152570480929
+"Deletion",119,"Finland",9.86733001658375
+"Foldback",10,"Finland",0.829187396351575
+"l2j Dup-InvDup",2,"Finland",0.165837479270315
+"l2j Dup-Trp-Dup",2,"Finland",0.165837479270315
+"Other",22,"Finland",1.82421227197347
+"Tandem duplication",312,"Finland",25.8706467661692
+"Templated insertion chain",4,"Finland",0.33167495854063
+"Templated insertion cycle",7,"Finland",0.580431177446103
+"Trans + ins",2,"Finland",0.165837479270315
+"Unbalanced inversion",6,"Finland",0.497512437810945
+"Unbalanced translocation",15,"Finland",1.24378109452736
+"Balanced inversion",36,"France",0.823610157858614
+"Balanced translocation",12,"France",0.274536719286205
+"Chromoplexy cycle",8,"France",0.183024479524136
+"Chromothripsis",529,"France",12.1024937085335
+"Complex unclassified",1391,"France",31.8233813772592
+"Deletion",377,"France",8.62502859757493
+"Foldback",5,"France",0.114390299702585
+"l2j Dup-InvDup",30,"France",0.686341798215511
+"l2j Dup-Trp-Dup",2,"France",0.0457561198810341
+"l2j Loss-InvDup",12,"France",0.274536719286205
+"Other",26,"France",0.594829558453443
+"Tandem duplication",1799,"France",41.1576298329902
+"Templated insertion bridge",12,"France",0.274536719286205
+"Templated insertion chain",12,"France",0.274536719286205
+"Templated insertion cycle",24,"France",0.549073438572409
+"Trans + dup",4,"France",0.0915122397620682
+"Trans + fb",2,"France",0.0457561198810341
+"Trans + ins",10,"France",0.22878059940517
+"Unbalanced inversion",29,"France",0.663463738274994
+"Unbalanced translocation",51,"France",1.16678105696637
