@@ -1,14 +1,14 @@
-# Integrated signatures define mutational processes in prostate cancer
-## PPCG Mutational Processes working group
+## Integrated signatures define mutational processes in prostate cancer
 
-This repository contains software and analysis code used for the publication   
-*"Integrated signatures define mutational processes in prostate cancer"* by Andreas J Gruber#, André V Olsen#, Barbara Hernando#, Kevin CL Cheng# et al. Geoff Macintyre\*, Jüri Reimand\*, Joachim Weischenfeldt\*
+Gruber AJ, Olsen AV, Hernando B, … Pan Prostate Cancer Group (PPCG), Macintyre G\*, Reimand J\*, Weischenfeldt J\*
+***Nature*** (2026). [https://doi.org/10.1038/s41586-026-10468-w](https://doi.org/10.1038/s41586-026-10468-w)
 
-
+> If you use this code or the integrated mutational footprints (IMFs), please cite the paper above.
+> 
 
 The scripts used for the analyses presented in the publication are described below. The data required to reproduce the figures are provided in the `input_data` folder. Access to the raw data needed to rerun the full analyses must be requested separately, although all analysis code is publicly available. 
 
-## Cohort overview (molecular features landscape)
+### Cohort overview (molecular features landscape)
 
 The R script for creating **Figure 1** of the main manuscript can be found in the following location:
 
@@ -17,7 +17,7 @@ features_landscape/merge_WGS_cohort_features.R
 features_landscape/plot_WGS_cohort_features.R
 ```
 
-## Description of the cohort
+### Description of the cohort
 
 The code for REMARK diagram (Extended Data Fig. 1), purities distribution (Supplementary Figure 21), ancestry distributions (Supplementary Figure 15), and exposures of CX signatures in the cohort (Extended Data Fig. 2) can be found:
 
@@ -25,9 +25,9 @@ The code for REMARK diagram (Extended Data Fig. 1), purities distribution (Suppl
 cohort_description/0_supplementary_descriptive_analyses.R
 ``` 
 
-## Simple and Complex Structural Variations (SVs)
+### Simple and Complex Structural Variations (SVs)
 
-### Complex SV signatures
+#### Complex SV signatures
 
 The code for extracting and visualising complex SV signatures (**Figure 2a**) can be found here:
 
@@ -42,7 +42,7 @@ The code for comparing complex SV signature composition in samples (**Figure 2b*
 complex_sv_signatures/NMF_cSV_summaryStats.R
 ``` 
 
-### Correlation of signatures 
+#### Correlation of signatures 
 
 The code for creating (**Figure 2c**) can be found here:
 
@@ -51,7 +51,7 @@ correlate_signatures/create_signature_correlation_files.R
 correlate_signatures/plot_signature_correlations.R
 ```
 
-### SV-SBS distance analyses
+#### SV-SBS distance analyses
 
 The code for SV-SBS distance analyses (**Figure 3a,b** and Supplementary Figure 6) can be found here:
 
@@ -59,7 +59,7 @@ The code for SV-SBS distance analyses (**Figure 3a,b** and Supplementary Figure 
 SBS_SV_association/SBS_SV_association.R
 ``` 
 
-### SV enrichment at genomic features
+#### SV enrichment at genomic features
 
 The code for enrichment of SVs at genomic features (TARBS, fragile sites, highly transcribed genes, early replication, late replication, PMD) (**Figure 3c**), can be found here:
 
@@ -67,7 +67,7 @@ The code for enrichment of SVs at genomic features (TARBS, fragile sites, highly
 genomic_features_permutation_test/permutation_based_visualization/circle_plot_all_feature_permutation_overlap.R
 ``` 
 
-### Investigating integrated mutational footprints
+#### Investigating integrated mutational footprints
 
 The code for investigating integrated mutational footprints (imfs) and plotting (**Figure 4a,b**) can be found here:
 ```console
@@ -77,25 +77,25 @@ integrated_mutational_footprints/plot_signatures_imfs_overview.R
 
 The code has also been used to create Supplementary Figures 12, 13a, 17, 18, and 19.
 
-### EOPC and LOPC-specific analyses
+#### EOPC and LOPC-specific analyses
 
 The code for EOPC and LOPC-specific analyses (**Figure 5 a,d-e**) can be found here:
 
 
-#### Split data into EOPC/LOPC: 
+##### Split data into EOPC/LOPC: 
 ```console
 ppcg_andre/code/complex_signatures_EOPC_LOPC/split_cSV_data_into_EOPC_LOPC.R
 ``` 
 
-#### Analyses and visualisation:
+##### Analyses and visualisation:
 
 ```console
 ppcg_andre/code/complex_signatures_EOPC_LOPC/sigs_association_analysis_by_EOPC_LOPC.R
 ``` 
 
-### Complex SV summary statistics
+#### Complex SV summary statistics
 
-#### SV counts per sample
+##### SV counts per sample
 
 The code for complex SV summary statistics including SV counts per sample and distinct complex SV per sample (Supplementary Figure 1) can be found here:
 
@@ -103,7 +103,7 @@ The code for complex SV summary statistics including SV counts per sample and di
 summary_stats/summaryStats_cSVc_final.R
 ``` 
 
-#### SV size density plots
+##### SV size density plots
 
 The code for density plots of SV sizes in simple and complex SV context (Supplementary Figure 2) can be found here:
 
@@ -111,7 +111,7 @@ The code for density plots of SV sizes in simple and complex SV context (Supplem
 summary_stats/cSVc_size_distributions.R
 ``` 
 
-#### Cohort-level SV analysis
+##### Cohort-level SV analysis
 
 The code for cohort SV balance (Supplementary Figure 3) can be found here: 
 
@@ -119,7 +119,7 @@ The code for cohort SV balance (Supplementary Figure 3) can be found here:
 summary_stats/PPCG_cSV_QC.R
 ``` 
 
-#### Complex SV breakpoints at cancer genes
+##### Complex SV breakpoints at cancer genes
 
 The code for enrichment analysis of complex SV breakpoints at cancer genes (Supplementary Figure 4) can be found here:
 
@@ -127,7 +127,7 @@ The code for enrichment analysis of complex SV breakpoints at cancer genes (Supp
 cancerGenes/cancerGenes_fisher_assoc.R
 ``` 
 
-### Multiple linear regression (cSV signatures/clusters against age)
+#### Multiple linear regression (cSV signatures/clusters against age)
 
 The code for multiple linear regression between age and cSV signatures or clusters (Supplementary Figure 23) can be found here:
 
@@ -135,7 +135,7 @@ The code for multiple linear regression between age and cSV signatures or cluste
 clinical_association/cSV_clinical_association_final.R
 ``` 
 
-## Assignment of SBS96 signatures
+### Assignment of SBS96 signatures
 
 The R script for the assignment of SBS96 signatures can be found in the following location:
 
@@ -144,7 +144,7 @@ assign_SBS_signatures/install_and_run_SigProfilerAssignment_v0.1.1.sh
 assign_SBS_signatures/assign_signatures.py
 ```
 
-## Assignment of ID83 signatures
+### Assignment of ID83 signatures
 
 The R script for the assignment of ID83 signatures can be found in the following location:
 
@@ -153,7 +153,7 @@ assign_ID_signatures/install_and_run_SigProfilerAssignment_v0.1.1.sh
 assign_ID_signatures/assign_signatures.py
 ```
 
-## Defining and quantifying integrated mutational footprints (IMFs)
+### Defining and quantifying integrated mutational footprints (IMFs)
 
 The R script for defining the 8 integrated mutational footprints (Extended Data Fig. 9), quantify their activities and assign the dominant IMF in each sample (**Figure 5a**) can be found here:
 
@@ -166,7 +166,7 @@ The R script for assessing the stability of IMF assignments to each sample (Supp
 imf_definitions_activities/1_imf_assignment_stability.R
 ```
 
-## Association analysis with genomic features
+### Association analysis with genomic features
 
 The code for analyses correlating signature exposures and IMFs with the presence/absence of driver mutations and deficiencies in DDR pathways (**Figures 2d-e**, **Figure 4c** and Supplementary Figure 14, Supplementary Figure 20, Supplementary Figure 29, Supplementary Figure 22, Extended Data Fig. 6) can be found:
 
@@ -180,7 +180,7 @@ associations_genomic_features/2_association_signatures_genomic_features.R
 associations_genomic_features/4_association_IMFacts_genomic_features.R 
 ```
 
-## Association analysis with clinical outcomes
+### Association analysis with clinical outcomes
 
 We linked dominant IMFs to clinical variables of the PPCG cohort, including metastasis-free survival, Gleason grades, metastasis indicator and age (**Figure 5b**, and Supplementary Figure 24, Supplementary Figure 26-27, Extended Data Fig. 8a). This code can be found here:
 
@@ -207,7 +207,7 @@ The code for exploring IMFs in multisamples from the same PPCG donor (**Figure 5
 association_clinical_outcomes/5_multi_samples_imf_assignment.R
 ``` 
 
-## TARBS and Replication timing analyses
+### TARBS and Replication timing analyses
 
 Code for AR binding sites analysis, including TARBS and NARBS ChromHMM status (Supplementary Figure 7e), and grouping TARBS by binding intensity calculated from Chip-seq data (Supplementary Figure 7f) can be found in: 
 ```console
