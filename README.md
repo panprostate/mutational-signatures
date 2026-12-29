@@ -182,26 +182,28 @@ associations_genomic_features/4_association_IMFacts_genomic_features.R
 
 ### Association analysis with clinical outcomes
 
-We linked dominant IMFs to clinical variables of the PPCG cohort, including metastasis-free survival, Gleason grades, metastasis indicator and age (**Figure 5b**, and Supplementary Figure 24, Supplementary Figure 26-27, Extended Data Fig. 8a). This code can be found here:
+A detailed description of the clinical analyses, including biopsy timing and limitations of the HMF treatment-response analysis, is given in [`association_clinical_outcomes/README.md`](association_clinical_outcomes/README.md). Note that input file names in `input_data/` is given in that README.
+
+We linked dominant IMFs to clinical variables of the PPCG cohort, including metastasis-free survival, Gleason grades, metastasis indicator and age (**Figure 5a**, and Supplementary Figure 24, Supplementary Figure 26-27, Extended Data Fig. 8a, 9a). This code can be found here:
 
 ```console
 association_clinical_outcomes/1_association_clinical_outcomes.R
 ```
 
-We then validated the link of NoCIN and late-to-early mutation ratio with better outcomes in the TCGA-PRAD cohort (Supplementary Figure 25 and Extended Data Fig. 8b). We first curated clinical data from TCGA & HMF cohorts. Data access should be requested to be able to extract and process TCGA & HMF data, and therefore reproduce the code. The code can be found here:
+We then validated the link of NoCIN and late-to-early mutation ratio with better outcomes in the TCGA-PRAD cohort (Supplementary Figure 25 and Extended Data Fig. 9b). We first curated clinical data from TCGA & HMF cohorts. Data access should be requested to be able to extract and process TCGA & HMF data, and therefore reproduce the code. The code can be found here:
 
 ```console
 association_clinical_outcomes/2_extract_clinical_data_validation_cohorts.R
 association_clinical_outcomes/3_validation_tcga.R
 ```
 
-We finally used HMF cohort to show treatment response prediction capacity of our IMF-based biomarkers (**Figure 5d** and Extended Data Fig. 8c, and Supplementary Table 2-4). The code can be found here:
+We finally used the HMF cohort in a retrospective, hypothesis-generating emulated trial to explore the potential of IMF-based biomarkers to predict response to second-line ARPI versus taxane therapy (**Figure 5c**, Extended Data Fig. 9c and Supplementary Tables 3-5). In HMF, the sequenced biopsy was in almost all cases collected after the second-line treatment analysed; see [`association_clinical_outcomes/README.md`](association_clinical_outcomes/README.md) for details, supporting analyses and limitations. The code can be found here:
 
 ```console
 association_clinical_outcomes/4_treatment_response_prediction_hmf.R
 ```
 
-The code for exploring IMFs in multisamples from the same PPCG donor (**Figure 5c**) can be found here:
+The code for exploring IMFs in multisamples from the same PPCG donor (**Figure 5b**) can be found here:
 
 ```console
 association_clinical_outcomes/5_multi_samples_imf_assignment.R
